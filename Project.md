@@ -39,17 +39,17 @@ Domain to Domain Relationships:
 * Can look at pictures, papers and comments, but cannot comment or add papers/pictures themselves unless they register
 #### Role 1 → Professional Astronomers/Researchers
 * CRUD -- can add/remove their own papers, pictures and comments. Can search for other users/papers/pictures
-Relationships:  
-User to User:
+##### Relationships:  
+##### User to User:
 * Can follow other users
 * Can message other users  
-User to Domain:
+##### User to Domain:
 * User posts a paper
 * User posts a picture
 * Update a page
 * Comment on other papers/pictures
 * Like other papers/pictures  
-Goals:
+##### Goals:
 * Connect with other users
 * More exposure for their papers/pictures
 * Easily read others papers and see others pictures

@@ -2,7 +2,9 @@
 ## Problem statement and Description:
 
 There is a current lack of a social networking platform which provides easy access to both the public and professional users (organizations, researchers, etc.) to collaborate and enthuse about space-related research. Our website will attempt to address this issue by creating a platform where a wide array of users (professional and public alike) can easily access and share space-related research, news, and scientific advances in hopes of increasing collaboration and raising public interest in the field.  
+  
 NASA’s API will be used as a baseline to provide information about space-related topics. Users will be able to contribute additional information to make these topics more robust and expand the topics included. Nonprofessional space enthusiasts will be able to access and comment on information provided by any registered organizations/researchers, while also being able to contribute photos of their own(e.g. http://spaceweathergallery.com/).  
+  
 Professional users (researchers, organizations, teams/projects) will be able to share research and interact with other organizations in manner mimicking a social networking platform, find articles, and so forth while also interacting with any of their followers/viewers. To better convey the potential domain objects and users we have provided them in the following framework below:
 
 

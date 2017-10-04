@@ -55,47 +55,47 @@ Domain to Domain Relationships:
 * Easily read others papers and see others pictures
 #### Role 2 → Amateur/Hobby Astronomers 
 * CRUD -- can add amateur astronomer pictures, can comment on others pictures/papers, can update/delete their own pictures and comments
-Relationships:	
-User to User:
+##### Relationships:	
+##### User to User:
 * Can follow other users
 * Can message other users
-User to Domain:
+##### User to Domain:
 * User posts a picture
 * Comment on papers/pictures
 * ‘Like’ other papers/pictures
-Goals:
+##### Goals:
 * Connect with experts and other users
 * Get to read about first hand experiences
 * Share their photos
 
 #### Role 3 -> Space Organizations and Publications - Space X, Nasa, Scientific American, New Scientist.
 * CRUD -- can add photos and posts, can comment on others pictures/papers, can update/delete their own pictures and comments
-* Relationships:	
-* User to User:
+##### Relationships:	
+##### User to User:
 * Can follow other users
 * Can message other users
 * Create user groups?
-* User to Domain:
+##### User to Domain:
 * User posts a picture
 * Comment on papers/pictures
 * ‘Like’ other papers/pictures
-* Goals:
+##### Goals:
 * Easily connect with experts and amateurs 
 * Easily find new research/data
 * Share new findings easily
 
-* Role 4 -> Universities/Science Teams (e.g. University of Chicago, Dark Energy Project) -> Collections of scientists
+#### Role 4 -> Universities/Science Teams (e.g. University of Chicago, Dark Energy Project) -> Collections of scientists
 * CRUD -- can add/remove their own papers, pictures and comments. Can search for other users/papers/pictures
-* Relationships:	
-* User to User:
+##### Relationships:	
+##### User to User:
 * Can follow other users
 * Can message other users
 * Create user groups?
-* User to Domain:
+##### User to Domain:
 * User posts a picture
 * Comment on papers/pictures
 * ‘Like’ other papers/pictures?
-* Goals:
+##### Goals:
 * Easily connect with other universities and scientists 
 * Easily find new research/data
 * Share new findings easily

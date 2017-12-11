@@ -47,7 +47,7 @@ In the Testing page, create detailed steps to test your application. The tests s
 
 ### A domain object related to another domain object, e.g., add a song to a playlist, an order that contains several products, a recipe that contains several ingredients, etc.
 
-<TO DO>
+[TO DO]
 
 ### An admin creates a user
 
@@ -57,7 +57,7 @@ In the Testing page, create detailed steps to test your application. The tests s
 
 ### An admin lists all users
 
-<TO DO>
+[TO DO]
 
 ### An admin edits/updates a particular user
 
